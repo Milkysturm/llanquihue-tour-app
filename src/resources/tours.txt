@@ -1,0 +1,6 @@
+Ruta Gastronomica Llanquihue;gastronomico;25000;12
+Paseo Lacustre Lago Llanquihue;lacustre;18000;20
+Excursion Volcan Osorno;cultural;35000;8
+City Tour Puerto Varas;cultural;15000;25
+Tour Cervecero Artesanal;gastronomico;22000;10
+Navegacion Saltos del Petrohue;lacustre;28000;15
